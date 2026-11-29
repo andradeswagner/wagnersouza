@@ -13,16 +13,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Wagner A. de Souza — Portfólio e Contatos</title>
-  <meta name="description" content="Página pessoal de Wagner A. de Souza com contatos e portfólio dos sistemas desenvolvidos: Donas da Trama e Unidade de Aquisições.">
+  <meta name="description" content="Página pessoal de Wagner A. de Souza com contatos e portfólio dos projetos desenvolvidos.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="topbar">
-    <div class="container topbar-inner">
+    <div class="topbar-inner">
       <a href="#inicio" class="brand">
         <span class="brand-dot" aria-hidden="true"></span>
         <span>Wagner A. de Souza</span>
@@ -39,7 +39,7 @@
     <!-- Hero -->
     <section id="inicio" class="hero">
       <div class="container">
-        <div class="hero-card">
+        <div class="hero-inner">
           <div class="avatar-wrap">
             <div class="avatar-inner">
               <img
@@ -49,21 +49,19 @@
               >
             </div>
           </div>
-          <div class="hero-content">
-            <h1>Wagner A. de Souza</h1>
-            <p class="hero-subtitle">
-              Bem-vindo à minha página pessoal. Aqui reúno meus canais de contato e uma vitrine interativa dos sistemas que desenvolvi para resolver necessidades reais do dia a dia.
-            </p>
-            <div class="hero-actions">
-              <a href="#portfolio" class="btn btn-primary">
-                <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
-                Ver Portfólio
-              </a>
-              <a href="#contatos" class="btn btn-ghost">
-                <i class="fa-solid fa-address-card" aria-hidden="true"></i>
-                Contatos e Links
-              </a>
-            </div>
+          <h1>Wagner A. de Souza</h1>
+          <p class="hero-subtitle">
+            Página pessoal com meus contatos e uma vitrine dos sistemas e projetos que desenvolvi.
+          </p>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary">
+              <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+              Ver Portfólio
+            </a>
+            <a href="#contatos" class="btn btn-ghost">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              Contatos
+            </a>
           </div>
         </div>
       </div>
@@ -74,208 +72,154 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">Projetos Desenvolvidos</span>
+            <span class="section-kicker">Projetos</span>
             <h2>Portfólio</h2>
             <p class="section-desc">
-              Explore as principais funcionalidades dos sistemas por meio de simulações interativas no painel ao lado de cada projeto.
+              Conheça as telas e funcionalidades principais de cada projeto.
             </p>
           </div>
           <div class="demo-notice" role="note">
             <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
-            <span>Demonstrações com dados 100% fictícios</span>
+            <span>Demonstrações com dados fictícios</span>
           </div>
         </div>
 
         <div class="portfolio-grid">
           <!-- Projeto 1: Donas da Trama -->
           <article class="project-card" aria-labelledby="proj-trama-title">
-            <div class="project-info">
-              <span class="project-badge badge-trama">
-                <i class="fa-solid fa-scissors" aria-hidden="true"></i>
-                Gestão de Ateliê + App Mobile
-              </span>
-              <h3 id="proj-trama-title">Donas da Trama</h3>
-              <p class="project-summary">
-                Sistema completo de gestão para ateliê artesanal, integrando o controle de encomendas sob medida, cálculo de ficha técnica e precificação, estoque de materiais, financeiro, emissão de notas fiscais e aplicativo mobile Android.
-              </p>
-
-              <ul class="feature-list">
-                <li>
-                  <i class="fa-solid fa-check" aria-hidden="true"></i>
-                  <span><strong>Encomendas e Produção:</strong> acompanhamento de pedidos, prazos de entrega e status por etapa.</span>
-                </li>
-                <li>
-                  <i class="fa-solid fa-check" aria-hidden="true"></i>
-                  <span><strong>Ficha Técnica e Precificação:</strong> composição de insumos, tempo de produção e margem sugerida.</span>
-                </li>
-                <li>
-                  <i class="fa-solid fa-check" aria-hidden="true"></i>
-                  <span><strong>Estoque, Inventário e Notas Fiscais:</strong> controle de matérias-primas, equipamentos e registros fiscais.</span>
-                </li>
-                <li>
-                  <i class="fa-solid fa-check" aria-hidden="true"></i>
-                  <span><strong>Banco Local ou Nuvem + Mobile:</strong> operação offline em SQLite ou sincronizada em PostgreSQL, com app Android.</span>
-                </li>
-              </ul>
-
-              <div class="tech-tags" aria-label="Tecnologias utilizadas">
-                <span class="tech-tag">Python</span>
-                <span class="tech-tag">FastAPI</span>
-                <span class="tech-tag">React</span>
-                <span class="tech-tag">TypeScript</span>
-                <span class="tech-tag">SQLite / PostgreSQL</span>
-                <span class="tech-tag">Android</span>
+            <div class="project-header-row">
+              <div class="project-info">
+                <span class="project-badge badge-trama">
+                  <i class="fa-solid fa-scissors" aria-hidden="true"></i>
+                  Gestão de Ateliê + App Mobile
+                </span>
+                <h3 id="proj-trama-title">Donas da Trama</h3>
+                <p class="project-summary">
+                  Sistema completo para gestão de ateliê artesanal: encomendas sob medida, cálculo dinâmico de ficha técnica e precificação, estoque de matérias-primas, notas fiscais, financeiro e aplicativo mobile Android integrado.
+                </p>
+                <div class="tech-tags" aria-label="Tecnologias utilizadas">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">FastAPI</span>
+                  <span class="tech-tag">React</span>
+                  <span class="tech-tag">TypeScript</span>
+                  <span class="tech-tag">SQLite / PostgreSQL</span>
+                  <span class="tech-tag">Android</span>
+                </div>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-ghost btn-sm" data-open-lightbox="trama">
+                  <i class="fa-solid fa-expand" aria-hidden="true"></i>
+                  Tela cheia
+                </button>
               </div>
             </div>
 
-            <div class="demo-window" data-demo="trama">
-              <div class="demo-titlebar">
-                <div class="window-dots" aria-hidden="true">
+            <div class="stage" data-stage="trama">
+              <div class="stage-bar">
+                <div class="stage-dots" aria-hidden="true">
                   <span></span><span></span><span></span>
                 </div>
-                <span class="demo-label">Simulação Interativa · Dados Fictícios</span>
+                <div class="stage-mode" role="tablist" aria-label="Modo de visualização Donas da Trama">
+                  <button type="button" class="stage-mode-btn active" role="tab" aria-selected="true" data-mode="telas">Telas do Sistema</button>
+                  <button type="button" class="stage-mode-btn" role="tab" aria-selected="false" data-mode="sim">Simulador</button>
+                </div>
               </div>
-              <div class="demo-tabs" role="tablist" aria-label="Funcionalidades do Donas da Trama">
-                <button class="demo-tab active" role="tab" aria-selected="true" data-tab="encomendas">Encomendas</button>
-                <button class="demo-tab" role="tab" aria-selected="false" data-tab="ficha">Ficha Técnica</button>
-                <button class="demo-tab" role="tab" aria-selected="false" data-tab="estoque">Estoque &amp; Financeiro</button>
-              </div>
-              <div class="demo-body" id="demo-trama-body"></div>
+              <div class="stage-viewport" id="stage-trama"></div>
             </div>
           </article>
 
           <!-- Projeto 2: Unidade de Aquisições -->
           <article class="project-card" aria-labelledby="proj-aquisicoes-title">
-            <div class="project-info">
-              <span class="project-badge badge-aquisicoes">
-                <i class="fa-solid fa-file-contract" aria-hidden="true"></i>
-                Gestão de Compras e Contratações
-              </span>
-              <h3 id="proj-aquisicoes-title">Unidade de Aquisições</h3>
-              <p class="project-summary">
-                Sistema web voltado à organização de processos de compra e contratações, reunindo planejamento anual (PCA), solicitações, mapa comparativo de cotações, controle de empenhos, fornecedores, penalidades e geração automática de documentos em Word.
-              </p>
-
-              <ul class="feature-list">
-                <li>
-                  <i class="fa-solid fa-check" aria-hidden="true"></i>
-                  <span><strong>Planejamento (PCA) e Processos:</strong> controle de saldo do plano anual, pauta e etapas das aquisições.</span>
-                </li>
-                <li>
-                  <i class="fa-solid fa-check" aria-hidden="true"></i>
-                  <span><strong>Mapa Comparativo e Economia:</strong> apuração de propostas entre fornecedores, índices de referência e economia gerada.</span>
-                </li>
-                <li>
-                  <i class="fa-solid fa-check" aria-hidden="true"></i>
-                  <span><strong>Empenhos, Fornecedores e Atestados:</strong> acompanhamento de saldos ativos, pré-qualificação e penalidades.</span>
-                </li>
-                <li>
-                  <i class="fa-solid fa-check" aria-hidden="true"></i>
-                  <span><strong>Geração de Documentos (.docx) e Auditoria:</strong> minutas condicionais em OOXML, relatórios, alertas e controle de permissões.</span>
-                </li>
-              </ul>
-
-              <div class="tech-tags" aria-label="Tecnologias utilizadas">
-                <span class="tech-tag">Python</span>
-                <span class="tech-tag">Flask</span>
-                <span class="tech-tag">SQLite / PostgreSQL</span>
-                <span class="tech-tag">OOXML (.docx)</span>
-                <span class="tech-tag">HTML / CSS / JS</span>
+            <div class="project-header-row">
+              <div class="project-info">
+                <span class="project-badge badge-aquisicoes">
+                  <i class="fa-solid fa-file-contract" aria-hidden="true"></i>
+                  Gestão de Compras e Contratações Públicas
+                </span>
+                <h3 id="proj-aquisicoes-title">Unidade de Aquisições</h3>
+                <p class="project-summary">
+                  Sistema corporativo para controle de processos de compras e licitações: planejamento anual (PCA), controle e execução de empenhos, controle de pauta com estoque, alertas de vigência e gerador de documentos em Word (.docx).
+                </p>
+                <div class="tech-tags" aria-label="Tecnologias utilizadas">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Flask</span>
+                  <span class="tech-tag">SQLite / PostgreSQL</span>
+                  <span class="tech-tag">OOXML (.docx)</span>
+                  <span class="tech-tag">HTML / CSS / JS</span>
+                </div>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-ghost btn-sm" data-open-lightbox="aquisicoes">
+                  <i class="fa-solid fa-expand" aria-hidden="true"></i>
+                  Tela cheia
+                </button>
               </div>
             </div>
 
-            <div class="demo-window" data-demo="aquisicoes">
-              <div class="demo-titlebar">
-                <div class="window-dots" aria-hidden="true">
+            <div class="stage" data-stage="aquisicoes">
+              <div class="stage-bar">
+                <div class="stage-dots" aria-hidden="true">
                   <span></span><span></span><span></span>
                 </div>
-                <span class="demo-label">Simulação Interativa · Dados Fictícios</span>
+                <div class="stage-mode" role="tablist" aria-label="Modo de visualização Unidade de Aquisições">
+                  <button type="button" class="stage-mode-btn active" role="tab" aria-selected="true" data-mode="telas">Telas do Sistema</button>
+                  <button type="button" class="stage-mode-btn" role="tab" aria-selected="false" data-mode="sim">Simulador</button>
+                </div>
               </div>
-              <div class="demo-tabs" role="tablist" aria-label="Funcionalidades da Unidade de Aquisições">
-                <button class="demo-tab active" role="tab" aria-selected="true" data-tab="processos">Processos</button>
-                <button class="demo-tab" role="tab" aria-selected="false" data-tab="mapa">Mapa Comparativo</button>
-                <button class="demo-tab" role="tab" aria-selected="false" data-tab="documentos">Empenhos &amp; Docs</button>
-              </div>
-              <div class="demo-body" id="demo-aquisicoes-body"></div>
+              <div class="stage-viewport" id="stage-aquisicoes"></div>
             </div>
           </article>
 
           <!-- Projeto 3: Dicas Linux e Windows (info.wsouza.com.br) -->
           <article class="project-card" aria-labelledby="proj-blog-title">
-            <div class="project-info">
-              <span class="project-badge badge-blog">
-                <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
-                Site / Blog Técnico (Hugo)
-              </span>
-              <h3 id="proj-blog-title">Dicas Linux e Windows</h3>
-              <p class="project-summary">
-                Portal de conteúdo técnico publicado em <strong>info.wsouza.com.br</strong>, construído com o gerador de sites estáticos Hugo. Reúne mais de 130 publicações entre artigos, dicas práticas, guias educacionais e tutoriais sobre Linux, Windows e ferramentas do dia a dia.
-              </p>
-
-              <ul class="feature-list">
-                <li>
-                  <i class="fa-solid fa-check" aria-hidden="true"></i>
-                  <span><strong>Organização por Categorias:</strong> conteúdo estruturado em Artigos, Dicas, Educacional e Tutoriais.</span>
-                </li>
-                <li>
-                  <i class="fa-solid fa-check" aria-hidden="true"></i>
-                  <span><strong>Cobertura Multiplataforma:</strong> materiais sobre Debian, Ubuntu, Fedora, Windows, Android e softwares livres.</span>
-                </li>
-                <li>
-                  <i class="fa-solid fa-check" aria-hidden="true"></i>
-                  <span><strong>Publicação Estática Rápida:</strong> páginas geradas em Markdown com tema Mainroad, RSS e deploy automatizado.</span>
-                </li>
-              </ul>
-
-              <div class="tech-tags" aria-label="Tecnologias utilizadas">
-                <span class="tech-tag">Hugo</span>
-                <span class="tech-tag">Markdown</span>
-                <span class="tech-tag">HTML5 / CSS3</span>
-                <span class="tech-tag">GitHub Pages</span>
+            <div class="project-header-row">
+              <div class="project-info">
+                <span class="project-badge badge-blog">
+                  <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+                  Portal Técnico (Hugo)
+                </span>
+                <h3 id="proj-blog-title">Dicas Linux e Windows</h3>
+                <p class="project-summary">
+                  No ar desde 2013, o portal reúne 132 publicações entre artigos, dicas, guias educacionais e tutoriais sobre Linux, Windows e aplicativos.
+                </p>
+                <div class="tech-tags" aria-label="Tecnologias utilizadas">
+                  <span class="tech-tag">Hugo</span>
+                  <span class="tech-tag">Markdown</span>
+                  <span class="tech-tag">HTML5 / CSS3</span>
+                  <span class="tech-tag">GitHub Pages</span>
+                </div>
               </div>
-
-              <a href="https://info.wsouza.com.br" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                Acessar info.wsouza.com.br
-              </a>
+              <div class="project-actions">
+                <a href="https://info.wsouza.com.br" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  Acessar portal
+                </a>
+              </div>
             </div>
 
-            <div class="demo-window" data-demo="blog">
-              <div class="demo-titlebar">
-                <div class="window-dots" aria-hidden="true">
+            <div class="stage" data-stage="blog">
+              <div class="stage-bar">
+                <div class="stage-dots" aria-hidden="true">
                   <span></span><span></span><span></span>
                 </div>
-                <span class="demo-label">info.wsouza.com.br · Visão Geral</span>
+                <div class="stage-mode" role="tablist" aria-label="Modo de visualização Dicas Linux e Windows">
+                  <button type="button" class="stage-mode-btn active" role="tab" aria-selected="true" data-mode="categorias">Categorias</button>
+                  <button type="button" class="stage-mode-btn" role="tab" aria-selected="false" data-mode="temas">Temas</button>
+                </div>
               </div>
-              <div class="demo-tabs" role="tablist" aria-label="Seções do Dicas Linux e Windows">
-                <button class="demo-tab active" role="tab" aria-selected="true" data-tab="visao">Categorias</button>
-                <button class="demo-tab" role="tab" aria-selected="false" data-tab="temas">Temas &amp; Guias</button>
-              </div>
-              <div class="demo-body" id="demo-blog-body"></div>
+              <div class="stage-viewport" id="stage-blog"></div>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Contatos -->
-    <section id="contatos" class="section">
+    <!-- Contatos (Apenas Logos) -->
+    <section id="contatos" class="contacts-section">
       <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-kicker">Canais Diretos</span>
-            <h2>Contatos e Links</h2>
-            <p class="section-desc">
-              Escolha o canal de sua preferência para falar comigo ou acompanhar meus projetos e publicações.
-            </p>
-          </div>
-          <button type="button" class="btn btn-ghost" id="copyEmailBtn">
-            <i class="fa-regular fa-copy" aria-hidden="true"></i>
-            Copiar e-mail
-          </button>
-        </div>
-
-        <div class="contacts-grid" id="contactsGrid"></div>
+        <h2>Contatos</h2>
+        <p>Clique em qualquer ícone para acessar o perfil ou enviar um e-mail.</p>
+        <div class="contacts-dock" id="contactsDock"></div>
       </div>
     </section>
   </main>
@@ -300,7 +244,31 @@
     </div>
   </footer>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="lightbox" id="screenLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <div>
+          <h3 class="lightbox-title" id="lightboxTitle"></h3>
+          <span class="lightbox-sub" id="lightboxSub"></span>
+        </div>
+        <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Fechar visualização">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="lightbox-body" id="lightboxBody"></div>
+      <div class="lightbox-footer">
+        <span id="lightboxCounter"></span>
+        <div class="lightbox-nav">
+          <button type="button" class="btn btn-ghost btn-sm" id="lightboxPrev">
+            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i> Anterior
+          </button>
+          <button type="button" class="btn btn-ghost btn-sm" id="lightboxNext">
+            Próxima <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <script src="app.js"></script>
 </body>
