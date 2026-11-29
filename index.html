@@ -1,106 +1,307 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-772HLKWNLM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-772HLKWNLM');
+  </script>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-772HLKWNLM"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-772HLKWNLM');
-</script>
-  
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Wagner A. de Souza — Meus Links</title>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
-<style>
-body{
-  margin:0;min-height:100vh;display:flex;justify-content:center;align-items:flex-start;
-  background:linear-gradient(180deg,#071024 0%,#07172a 100%);color:#fff;font-family:Inter,sans-serif;
-  padding:50px 24px 24px;
-}
-.wrap{max-width:480px;width:100%}
-.card{
-  background:rgba(11,18,32,0.8);backdrop-filter:blur(6px);padding:28px;border-radius:20px;text-align:center;
-}
-.avatar{width:128px;height:128px;border-radius:50%;overflow:hidden;margin:0 auto 16px;transition:transform .4s;}
-.avatar img{width:25%;height:25%;object-fit:cover;transition:transform .4s;}
-.avatar:hover{transform:scale(1.05);}
-.avatar:hover img{transform:scale(1.08) rotate(2deg);}
-h1{margin:12px 0 4px;font-size:20px}
-p.bio{margin:0;color:#9aa4b2;font-size:13px;line-height:1.4}
-.links{display:flex;flex-direction:column;gap:12px;margin-top:18px;text-align:left}
-a.link{
-  display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:12px;background:#0b1220;
-  text-decoration:none;color:#fff;font-weight:700;transition:transform .2s ease,background .2s ease;
-}
-a.link:hover{transform:scale(1.02);background:rgba(255,255,255,0.05);}
-.link i{
-  width:32px;height:32px;border-radius:50%;display:flex;justify-content:center;align-items:center;
-  color:#fff;font-size:16px;transition:transform .3s;animation:float 3s ease-in-out infinite alternate;
-}
-.instagram i{background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af,#515bd4);}
-.whatsapp i{background:#25D366;}
-.youtube i{background:#FF0000;}
-.threads i{background:#000;}
-.linkedin i{background:#0A66C2;}
-.deezer i{background:#00C7F2;}
-.blog i{background:#7c3aed;}
-.email i{background:#D44638;}
-.link:hover i{transform:scale(1.25);}
-@keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-2px)}100%{transform:translateY(0)}}
-@media(max-width:420px){.avatar{width:112px;height:112px}}
-
-/* Footer */
-footer{
-  margin-top:24px;font-size:12px;color:#9aa4b2;text-align:center;
-}
-.footer-tech{margin-top:8px;display:flex;justify-content:center;gap:16px;flex-wrap:wrap;}
-.footer-tech a{
-  display:flex;align-items:center;gap:6px;color:#9aa4b2;text-decoration:none;font-size:12px;
-}
-.footer-tech a:hover{color:#fff;}
-.footer-tech i{font-size:16px;}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wagner A. de Souza — Portfólio e Contatos</title>
+  <meta name="description" content="Página pessoal de Wagner A. de Souza com contatos e portfólio dos sistemas desenvolvidos: Donas da Trama e Unidade de Aquisições.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="wrap">
-  <main class="card">
-    <span class="avatar"><img src="https://info.wsouza.com.br/img/wsouza.png" alt="Foto de perfil"></span>
-    <h1>Wagner A. de Souza</h1>
-    <p class="bio"></p>
-    <section class="links" id="linksList"></section>
-    <footer>
-      <p>© 2025 - Wagner A. de Souza - <a href="https://www.wagnersouza.com.br" target="_blank" style="color:#9aa4b2">www.wagnersouza.com.br</a></p>
-      <p>Desenvolvido com:</p>
-      <div class="footer-tech">
-        <a href="https://developer.mozilla.org/docs/Web/HTML" target="_blank"><i class="fa-brands fa-html5" style="color:#E34F26;"></i>HTML5</a>
-        <a href="https://developer.mozilla.org/docs/Web/CSS" target="_blank"><i class="fa-brands fa-css3-alt" style="color:#1572B6;"></i>CSS3</a>
-        <a href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank"><i class="fa-brands fa-js" style="color:#F7DF1E;"></i>JavaScript</a>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#inicio" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Wagner A. de Souza</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contatos">Contatos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="inicio" class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="avatar-wrap">
+            <div class="avatar-inner">
+              <img
+                src="https://info.wsouza.com.br/img/wsouza.png"
+                alt="Foto de Wagner A. de Souza"
+                onerror="this.style.display='none'; this.parentElement.textContent='WS';"
+              >
+            </div>
+          </div>
+          <div class="hero-content">
+            <h1>Wagner A. de Souza</h1>
+            <p class="hero-subtitle">
+              Bem-vindo à minha página pessoal. Aqui reúno meus canais de contato e uma vitrine interativa dos sistemas que desenvolvi para resolver necessidades reais do dia a dia.
+            </p>
+            <div class="hero-actions">
+              <a href="#portfolio" class="btn btn-primary">
+                <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                Ver Portfólio
+              </a>
+              <a href="#contatos" class="btn btn-ghost">
+                <i class="fa-solid fa-address-card" aria-hidden="true"></i>
+                Contatos e Links
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
-    </footer>
+    </section>
+
+    <!-- Portfólio -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Projetos Desenvolvidos</span>
+            <h2>Portfólio</h2>
+            <p class="section-desc">
+              Explore as principais funcionalidades dos sistemas por meio de simulações interativas no painel ao lado de cada projeto.
+            </p>
+          </div>
+          <div class="demo-notice" role="note">
+            <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+            <span>Demonstrações com dados 100% fictícios</span>
+          </div>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Projeto 1: Donas da Trama -->
+          <article class="project-card" aria-labelledby="proj-trama-title">
+            <div class="project-info">
+              <span class="project-badge badge-trama">
+                <i class="fa-solid fa-scissors" aria-hidden="true"></i>
+                Gestão de Ateliê + App Mobile
+              </span>
+              <h3 id="proj-trama-title">Donas da Trama</h3>
+              <p class="project-summary">
+                Sistema completo de gestão para ateliê artesanal, integrando o controle de encomendas sob medida, cálculo de ficha técnica e precificação, estoque de materiais, financeiro, emissão de notas fiscais e aplicativo mobile Android.
+              </p>
+
+              <ul class="feature-list">
+                <li>
+                  <i class="fa-solid fa-check" aria-hidden="true"></i>
+                  <span><strong>Encomendas e Produção:</strong> acompanhamento de pedidos, prazos de entrega e status por etapa.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check" aria-hidden="true"></i>
+                  <span><strong>Ficha Técnica e Precificação:</strong> composição de insumos, tempo de produção e margem sugerida.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check" aria-hidden="true"></i>
+                  <span><strong>Estoque, Inventário e Notas Fiscais:</strong> controle de matérias-primas, equipamentos e registros fiscais.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check" aria-hidden="true"></i>
+                  <span><strong>Banco Local ou Nuvem + Mobile:</strong> operação offline em SQLite ou sincronizada em PostgreSQL, com app Android.</span>
+                </li>
+              </ul>
+
+              <div class="tech-tags" aria-label="Tecnologias utilizadas">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">SQLite / PostgreSQL</span>
+                <span class="tech-tag">Android</span>
+              </div>
+            </div>
+
+            <div class="demo-window" data-demo="trama">
+              <div class="demo-titlebar">
+                <div class="window-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="demo-label">Simulação Interativa · Dados Fictícios</span>
+              </div>
+              <div class="demo-tabs" role="tablist" aria-label="Funcionalidades do Donas da Trama">
+                <button class="demo-tab active" role="tab" aria-selected="true" data-tab="encomendas">Encomendas</button>
+                <button class="demo-tab" role="tab" aria-selected="false" data-tab="ficha">Ficha Técnica</button>
+                <button class="demo-tab" role="tab" aria-selected="false" data-tab="estoque">Estoque &amp; Financeiro</button>
+              </div>
+              <div class="demo-body" id="demo-trama-body"></div>
+            </div>
+          </article>
+
+          <!-- Projeto 2: Unidade de Aquisições -->
+          <article class="project-card" aria-labelledby="proj-aquisicoes-title">
+            <div class="project-info">
+              <span class="project-badge badge-aquisicoes">
+                <i class="fa-solid fa-file-contract" aria-hidden="true"></i>
+                Gestão de Compras e Contratações
+              </span>
+              <h3 id="proj-aquisicoes-title">Unidade de Aquisições</h3>
+              <p class="project-summary">
+                Sistema web voltado à organização de processos de compra e contratações, reunindo planejamento anual (PCA), solicitações, mapa comparativo de cotações, controle de empenhos, fornecedores, penalidades e geração automática de documentos em Word.
+              </p>
+
+              <ul class="feature-list">
+                <li>
+                  <i class="fa-solid fa-check" aria-hidden="true"></i>
+                  <span><strong>Planejamento (PCA) e Processos:</strong> controle de saldo do plano anual, pauta e etapas das aquisições.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check" aria-hidden="true"></i>
+                  <span><strong>Mapa Comparativo e Economia:</strong> apuração de propostas entre fornecedores, índices de referência e economia gerada.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check" aria-hidden="true"></i>
+                  <span><strong>Empenhos, Fornecedores e Atestados:</strong> acompanhamento de saldos ativos, pré-qualificação e penalidades.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check" aria-hidden="true"></i>
+                  <span><strong>Geração de Documentos (.docx) e Auditoria:</strong> minutas condicionais em OOXML, relatórios, alertas e controle de permissões.</span>
+                </li>
+              </ul>
+
+              <div class="tech-tags" aria-label="Tecnologias utilizadas">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Flask</span>
+                <span class="tech-tag">SQLite / PostgreSQL</span>
+                <span class="tech-tag">OOXML (.docx)</span>
+                <span class="tech-tag">HTML / CSS / JS</span>
+              </div>
+            </div>
+
+            <div class="demo-window" data-demo="aquisicoes">
+              <div class="demo-titlebar">
+                <div class="window-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="demo-label">Simulação Interativa · Dados Fictícios</span>
+              </div>
+              <div class="demo-tabs" role="tablist" aria-label="Funcionalidades da Unidade de Aquisições">
+                <button class="demo-tab active" role="tab" aria-selected="true" data-tab="processos">Processos</button>
+                <button class="demo-tab" role="tab" aria-selected="false" data-tab="mapa">Mapa Comparativo</button>
+                <button class="demo-tab" role="tab" aria-selected="false" data-tab="documentos">Empenhos &amp; Docs</button>
+              </div>
+              <div class="demo-body" id="demo-aquisicoes-body"></div>
+            </div>
+          </article>
+
+          <!-- Projeto 3: Dicas Linux e Windows (info.wsouza.com.br) -->
+          <article class="project-card" aria-labelledby="proj-blog-title">
+            <div class="project-info">
+              <span class="project-badge badge-blog">
+                <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+                Site / Blog Técnico (Hugo)
+              </span>
+              <h3 id="proj-blog-title">Dicas Linux e Windows</h3>
+              <p class="project-summary">
+                Portal de conteúdo técnico publicado em <strong>info.wsouza.com.br</strong>, construído com o gerador de sites estáticos Hugo. Reúne mais de 130 publicações entre artigos, dicas práticas, guias educacionais e tutoriais sobre Linux, Windows e ferramentas do dia a dia.
+              </p>
+
+              <ul class="feature-list">
+                <li>
+                  <i class="fa-solid fa-check" aria-hidden="true"></i>
+                  <span><strong>Organização por Categorias:</strong> conteúdo estruturado em Artigos, Dicas, Educacional e Tutoriais.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check" aria-hidden="true"></i>
+                  <span><strong>Cobertura Multiplataforma:</strong> materiais sobre Debian, Ubuntu, Fedora, Windows, Android e softwares livres.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check" aria-hidden="true"></i>
+                  <span><strong>Publicação Estática Rápida:</strong> páginas geradas em Markdown com tema Mainroad, RSS e deploy automatizado.</span>
+                </li>
+              </ul>
+
+              <div class="tech-tags" aria-label="Tecnologias utilizadas">
+                <span class="tech-tag">Hugo</span>
+                <span class="tech-tag">Markdown</span>
+                <span class="tech-tag">HTML5 / CSS3</span>
+                <span class="tech-tag">GitHub Pages</span>
+              </div>
+
+              <a href="https://info.wsouza.com.br" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                Acessar info.wsouza.com.br
+              </a>
+            </div>
+
+            <div class="demo-window" data-demo="blog">
+              <div class="demo-titlebar">
+                <div class="window-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="demo-label">info.wsouza.com.br · Visão Geral</span>
+              </div>
+              <div class="demo-tabs" role="tablist" aria-label="Seções do Dicas Linux e Windows">
+                <button class="demo-tab active" role="tab" aria-selected="true" data-tab="visao">Categorias</button>
+                <button class="demo-tab" role="tab" aria-selected="false" data-tab="temas">Temas &amp; Guias</button>
+              </div>
+              <div class="demo-body" id="demo-blog-body"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contatos -->
+    <section id="contatos" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Canais Diretos</span>
+            <h2>Contatos e Links</h2>
+            <p class="section-desc">
+              Escolha o canal de sua preferência para falar comigo ou acompanhar meus projetos e publicações.
+            </p>
+          </div>
+          <button type="button" class="btn btn-ghost" id="copyEmailBtn">
+            <i class="fa-regular fa-copy" aria-hidden="true"></i>
+            Copiar e-mail
+          </button>
+        </div>
+
+        <div class="contacts-grid" id="contactsGrid"></div>
+      </div>
+    </section>
   </main>
-</div>
-<script>
-const data=[
-{t:'E-mail',i:'fa-solid fa-envelope',h:'mailto:wagner@wagnersouza.com.br',c:'email'},
-{t:'LinkedIn',i:'fa-brands fa-linkedin',h:'https://www.linkedin.com/in/andradeswagner/',c:'linkedin'},
-{t:'Instagram',i:'fa-brands fa-instagram',h:'https://www.instagram.com/andradeswagner',c:'instagram'},
-{t:'Threads',i:'fa-brands fa-threads',h:'https://www.threads.net/@andradeswagner',c:'threads'},
-{t:'YouTube - Andrade´s Tube',i:'fa-brands fa-youtube',h:'https://www.youtube.com/@andradeswagner',c:'youtube'},
-<!--{t:'Deezer - Andrade´s FM',i:'fa-brands fa-deezer',h:'https://www.deezer.com/br/profile/6640196421/playlists',c:'deezer'},-->
-{t:'Dicas Linux e Windows',i:'fa-solid fa-laptop-code',h:'https://info.wsouza.com.br',c:'blog'},
-];
-const L=document.getElementById('linksList');
-data.forEach(d=>{
-  const a=document.createElement('a');
-  a.className='link '+d.c; a.href=d.h; a.target='_blank'; a.rel='noopener noreferrer'; a.title=d.t; a.setAttribute('aria-label',d.t);
-  const icon=document.createElement('i'); icon.className=d.i; icon.setAttribute('aria-hidden','true');
-  const text=document.createElement('span'); text.textContent=d.t;
-  a.appendChild(icon); a.appendChild(text); L.appendChild(a);
-});
-</script>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        © 2026 - Wagner A. de Souza -
+        <a href="https://www.wagnersouza.com.br" target="_blank" rel="noopener noreferrer">www.wagnersouza.com.br</a>
+      </p>
+      <div class="footer-tech" aria-label="Tecnologias da página">
+        <a href="https://developer.mozilla.org/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-html5" style="color:#E34F26;" aria-hidden="true"></i>HTML5
+        </a>
+        <a href="https://developer.mozilla.org/docs/Web/CSS" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-css3-alt" style="color:#1572B6;" aria-hidden="true"></i>CSS3
+        </a>
+        <a href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-js" style="color:#F7DF1E;" aria-hidden="true"></i>JavaScript
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
 </body>
 </html>
