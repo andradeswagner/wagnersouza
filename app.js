@@ -634,7 +634,7 @@
             </div>
 
             <div style="background:#ffffff;border:1px solid #e2e8f0;border-radius:8px;padding:12px;font-size:11px;">
-              <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px;">
+              <div class="sanpea-docx-grid">
                 <div style="border:1px solid #cbd5e1;border-radius:6px;padding:8px;">
                   <strong style="color:#0C56A4;display:block;margin-bottom:4px;"><i class="fas fa-check-circle"></i> Mapa Comparativo</strong>
                   <span>Gera tabela comparativa com marcas, preços cotados e cálculo de economia direto no formato Office Open XML.</span>

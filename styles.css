@@ -304,6 +304,7 @@ a {
   display: flex;
   flex-direction: column;
   gap: 24px;
+  min-width: 0;
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   transition: border-color 0.25s ease, background 0.25s ease;
@@ -401,6 +402,7 @@ a {
   overflow: hidden;
   box-shadow: 0 24px 50px rgba(0, 0, 0, 0.5);
   width: 100%;
+  min-width: 0;
 }
 
 .stage-bar {
@@ -1315,28 +1317,285 @@ a {
   gap: 8px;
 }
 
+.sanpea-docx-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
 /* Responsive */
 @media (max-width: 900px) {
-  .project-card {
-    grid-template-columns: 1fr;
+  .sanpea-dash-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 768px) {
   .hero {
-    padding: 52px 0 36px;
+    padding: 48px 0 36px;
+  }
+
+  .section {
+    padding: 36px 0;
+  }
+
+  .section-header {
+    margin-bottom: 24px;
+  }
+
+  .topbar-inner {
+    max-width: 100%;
+    padding: 7px 12px;
+  }
+
+  .portfolio-grid {
+    gap: 24px;
   }
 
   .project-card {
     padding: 20px;
+    gap: 18px;
   }
 
-  .mock-cards-row {
+  .project-header-row {
+    gap: 14px;
+  }
+
+  .project-info {
+    min-width: 0;
+  }
+
+  .project-info h3 {
+    font-size: 22px;
+  }
+
+  .project-summary {
+    font-size: 14px;
+  }
+
+  .stage-viewport {
+    padding: 14px;
+    min-height: auto;
+  }
+
+  .mock-nav--trama,
+  .mock-nav--sanpea,
+  .mock-frame--full .mock-nav--sanpea {
+    height: auto;
+    min-height: 44px;
+    flex-wrap: wrap;
+    padding: 10px 12px;
+    gap: 8px;
+  }
+
+  .trama-menu,
+  .sanpea-menu,
+  .mock-frame--full .sanpea-menu {
+    flex-wrap: wrap;
+    gap: 6px;
+    font-size: 11.5px;
+  }
+
+  .trama-menu a,
+  .sanpea-menu a {
+    padding: 3px 7px;
+  }
+
+  .sanpea-user {
+    margin-left: auto;
+    font-size: 11.5px;
+  }
+
+  .trama-main,
+  .sanpea-main,
+  .mock-frame--full .trama-main,
+  .mock-frame--full .sanpea-main {
+    padding: 12px;
+    min-height: auto;
+  }
+
+  .sanpea-header-flex {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .sanpea-header-title {
+    font-size: 14px;
+  }
+
+  .sanpea-toolbar {
+    flex-wrap: wrap;
+  }
+
+  .sanpea-radar-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 10px 12px;
+  }
+
+  .sanpea-radar-kpis {
+    flex-wrap: wrap;
+    gap: 6px;
+    font-size: 11px;
+  }
+
+  .sanpea-dash-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .sanpea-planilha-card,
+  .demo-table-wrap {
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .stage-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .sanpea-docx-grid {
     grid-template-columns: 1fr;
   }
 
+  .lightbox {
+    padding: 10px;
+  }
+
+  .lightbox-dialog {
+    max-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    border-radius: 18px;
+  }
+
+  .lightbox-body {
+    overflow-y: auto;
+    padding: 12px;
+  }
+
+  .lightbox-footer {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .topbar {
+    top: 8px;
+    padding: 0 10px;
+  }
+
+  .topbar-inner {
+    flex-wrap: wrap;
+    justify-content: center;
+    border-radius: 18px;
+    padding: 8px 12px;
+    gap: 6px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
   .nav-links a {
-    padding: 6px 10px;
-    font-size: 12.5px;
+    font-size: 12px;
+    padding: 5px 9px;
+  }
+
+  .hero {
+    padding: 32px 0 24px;
+  }
+
+  .avatar-wrap {
+    width: 88px;
+    height: 88px;
+    margin-bottom: 16px;
+  }
+
+  .hero-subtitle {
+    font-size: 14.5px;
+    margin-bottom: 22px;
+  }
+
+  .hero-actions {
+    gap: 8px;
+  }
+
+  .btn {
+    padding: 9px 16px;
+    font-size: 13px;
+  }
+
+  .project-card {
+    padding: 16px;
+    border-radius: 18px;
+  }
+
+  .project-info h3 {
+    font-size: 20px;
+  }
+
+  .project-summary {
+    font-size: 13.5px;
+  }
+
+  .stage-bar {
+    padding: 10px 12px;
+    flex-wrap: wrap;
+  }
+
+  .stage-mode-btn {
+    font-size: 11.5px;
+    padding: 5px 10px;
+  }
+
+  .stage-viewport {
+    padding: 10px;
+  }
+
+  .stage-pill {
+    font-size: 11.5px;
+    padding: 5px 11px;
+  }
+
+  .calc-controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+
+  .calc-row {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .contacts-dock {
+    gap: 10px;
+  }
+
+  .contact-logo-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+    font-size: 21px;
+  }
+}
+
+@media (hover: none) {
+  .contact-logo-btn::after {
+    display: none;
   }
 }
